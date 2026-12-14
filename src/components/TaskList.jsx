@@ -1,5 +1,5 @@
 import TaskItem from './TaskItem';
-export default function TaskList ({tasks, deleteTask}){
+export default function TaskList ({tasks, deleteTask, toggleTask}){
 
     return(
         <ul>
@@ -7,6 +7,7 @@ export default function TaskList ({tasks, deleteTask}){
                 <TaskItem key={task.id} 
                 task = {task}
                 deleteTask = {deleteTask}
+                toggleTask = {toggleTask}
                 /> 
             ))}
         </ul>
